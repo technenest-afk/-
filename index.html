@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09060d">
+  <meta name="description" content="Un pequeño universo hecho de estrellas, palabras y canciones.">
+  <title>Donde late el ruido</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#inicio" aria-label="Volver al inicio">DLR<span>✦</span></a>
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#universo">Universo</a><a href="#poemas">Poemas</a><a href="#canciones">Canciones</a><a href="#carta">La carta</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-stars" id="heroStars" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="eyebrow">UN LUGAR ENTRE INFINITOS</p>
+        <h1>Hay corazones que<br>encuentran su <em>propio universo.</em></h1>
+        <p class="hero-sub">A veces, alguien aparece y hasta el silencio empieza a brillar.</p>
+        <a class="button button-primary" href="#universo">Entrar al universo <span>↗</span></a>
+      </div>
+      <div class="heart-orbit" aria-label="Un planeta con forma de corazón">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="heart-planet"><div class="heart-core">♥</div><span class="planet-glint"></span></div>
+        <span class="moon moon-one"></span><span class="moon moon-two"></span>
+      </div>
+      <div class="scroll-hint">DESLIZÁ PARA DESCUBRIR <span>↓</span></div>
+    </section>
+
+    <section class="section universe-section" id="universo">
+      <div class="section-heading">
+        <p class="eyebrow">01 — CARTOGRAFÍA DEL AZAR</p>
+        <h2>Un universo <em>por descubrir.</em></h2>
+        <p>Hay pequeñas luces que solo se encienden cuando alguien se acerca.</p>
+      </div>
+      <div class="universe-panel">
+        <div class="constellation-field" id="constellationField">
+          <svg class="constellation-lines" viewBox="0 0 800 430" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M110 290 L210 170 L345 215 L465 90 L585 180 L700 105" />
+            <path d="M210 170 L260 340 L420 315 L585 180" />
+          </svg>
+          <button class="star-node node-a" data-message="Me gusta que existan encuentros que no estaban en los planes.">✦<span>01</span></button>
+          <button class="star-node node-b" data-message="Hay detalles pequeños que, sin hacer ruido, se quedan.">✦<span>02</span></button>
+          <button class="star-node node-c" data-message="Qué lindo es descubrir de a poquito todo lo que hace única a una persona.">✦<span>03</span></button>
+          <button class="star-node node-d" data-message="A veces una conversación puede iluminar un día entero.">✦<span>04</span></button>
+          <button class="star-node node-e" data-message="Todavía quedan tantas cosas lindas por conocer.">✦<span>05</span></button>
+          <button class="star-node node-f" data-message="No hace falta entenderlo todo; algunas cosas simplemente se sienten.">✦<span>06</span></button>
+          <div class="planet-small"><span>♥</span></div>
+          <div class="star-message" id="starMessage" role="status" aria-live="polite">Elegí una estrella. Tal vez tenga algo para decirte.</div>
+        </div>
+        <div class="universe-caption"><span>SEIS ESTRELLAS · SEIS SECRETOS</span><span>TOCÁ PARA REVELAR ✧</span></div>
+      </div>
+      <div class="little-note"><span class="note-symbol">✧</span><p>Entre millones de posibilidades, qué curioso y qué bonito es coincidir.</p><span class="note-symbol">✧</span></div>
+    </section>
+
+    <section class="section poems-section" id="poemas">
+      <div class="section-heading">
+        <p class="eyebrow">02 — PALABRAS QUE SE QUEDAN</p>
+        <h2>Pequeñas formas de <em>decirlo.</em></h2>
+        <p>Un puñado de versos para eso que empieza despacio y despierta tantas cosas.</p>
+      </div>
+      <div class="poem-layout">
+        <div class="poem-list" id="poemList" role="tablist" aria-label="Elegir poema">
+          <button class="poem-tab active" data-poem="0" role="tab" aria-selected="true">01 <span>La casualidad</span> ↗</button>
+          <button class="poem-tab" data-poem="1" role="tab" aria-selected="false">02 <span>Detalles</span> ↗</button>
+          <button class="poem-tab" data-poem="2" role="tab" aria-selected="false">03 <span>Por descubrir</span> ↗</button>
+          <button class="poem-tab" data-poem="3" role="tab" aria-selected="false">04 <span>Tu manera</span> ↗</button>
+          <button class="poem-tab" data-poem="4" role="tab" aria-selected="false">05 <span>Sin apuro</span> ↗</button>
+        </div>
+        <article class="poem-card">
+          <div class="poem-card-top"><span id="poemNumber">POEMA 01</span><span>✧</span></div>
+          <h3 id="poemTitle">La casualidad</h3>
+          <p class="poem-text" id="poemText">No sé qué tuvo aquel instante,<br>ni qué cambió sin avisar;<br>solo sé que desde entonces<br>me dan ganas de conversar.<br><br>De conocer tus días simples,<br>tus sueños, tu forma de mirar;<br>porque hay personas que aparecen<br>y hacen más lindo el azar.</p>
+          <div class="poem-actions"><span>ESCRITO EN VOZ BAJA</span><button class="text-button" id="copyPoem">Copiar poema <span>▣</span></button></div>
+          <p class="copy-status" id="copyStatus" aria-live="polite"></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section music-section" id="canciones">
+      <div class="section-heading">
+        <p class="eyebrow">03 — FRECUENCIAS DEL CORAZÓN</p>
+        <h2>Canciones para <em>dedicar.</em></h2>
+        <p>Hay cosas que a veces encuentran su mejor forma en una melodía.</p>
+      </div>
+      <div class="music-layout">
+        <div class="player-shell">
+          <div class="player-top"><span>FRECUENCIA ROMÁNTICA</span><span class="live-dot"></span></div>
+          <div class="record-art" id="recordArt"><div class="record"><div class="record-label">DLR<span>✦</span></div></div><div class="tonearm"></div></div>
+          <div class="track-info"><p id="trackArtist">Aerosmith</p><h3 id="trackTitle">I Don't Want to Miss a Thing</h3><span id="trackIndex">01 / 08</span></div>
+          <div class="player-controls"><button id="prevTrack" aria-label="Canción anterior">⟵</button><button class="play-toggle" id="playToggle" aria-label="Reproducir o pausar video">▶</button><button id="nextTrack" aria-label="Canción siguiente">⟶</button></div>
+          <label class="cc-toggle"><input type="checkbox" id="captionsToggle" checked> Subtítulos en español cuando estén disponibles</label>
+          <p class="player-hint">La reproducción comienza solo cuando vos la elegís.</p>
+        </div>
+        <div class="playlist-wrap">
+          <div class="playlist-heading"><span>LISTA DE REPRODUCCIÓN</span><span>08 TEMAS</span></div>
+          <div class="playlist" id="playlist">
+            <button class="track-row active" data-track="0"><span>01</span><span><b>I Don't Want to Miss a Thing</b><small>Aerosmith</small></span><i>♪</i></button>
+            <button class="track-row" data-track="1"><span>02</span><span><b>Still Loving You</b><small>Scorpions</small></span><i>♪</i></button>
+            <button class="track-row" data-track="2"><span>03</span><span><b>Wonderful Tonight</b><small>Eric Clapton</small></span><i>♪</i></button>
+            <button class="track-row" data-track="3"><span>04</span><span><b>Iris</b><small>Goo Goo Dolls</small></span><i>♪</i></button>
+            <button class="track-row" data-track="4"><span>05</span><span><b>Lamento Boliviano</b><small>Enanitos Verdes</small></span><i>♪</i></button>
+            <button class="track-row" data-track="5"><span>06</span><span><b>De Música Ligera</b><small>Soda Stereo</small></span><i>♪</i></button>
+            <button class="track-row" data-track="6"><span>07</span><span><b>November Rain</b><small>Guns N' Roses</small></span><i>♪</i></button>
+            <button class="track-row" data-track="7"><span>08</span><span><b>Always</b><small>Bon Jovi</small></span><i>♪</i></button>
+          </div>
+          <div class="video-wrap"><div id="youtubePlayer" title="Reproductor de YouTube"></div></div>
+          <p class="youtube-fallback" id="youtubeFallback">¿No se reproduce? <a id="youtubeLink" href="https://www.youtube.com/" target="_blank" rel="noopener">Abrir en YouTube ↗</a></p>
+          <p class="embed-note">Los videos dependen de la disponibilidad de inserción definida por cada canal. Si alguno está restringido, podés abrirlo directamente en YouTube.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="vinyl-section">
+      <div class="vinyl-copy"><p class="eyebrow">04 — LADO B: LO QUE NO SE DICE</p><h2>Hay algo más<br>en este <em>disco.</em></h2><p>Algunas dedicatorias esperan en silencio hasta que alguien se acerca.</p><span class="vinyl-instruction">TOCÁ EL VINILO PARA DESCUBRIRLO</span></div>
+      <button class="big-vinyl" id="secretVinyl" aria-label="Girar el vinilo y revelar una dedicatoria">
+        <span class="vinyl-grooves"></span><span class="vinyl-center">♥<small>DLR · LADO B</small></span><span class="vinyl-shine"></span>
+      </button>
+      <p class="vinyl-secret" id="vinylSecret" aria-live="polite">Hay una dedicatoria guardada acá.</p>
+    </section>
+
+    <section class="section letter-section" id="carta">
+      <div class="section-heading">
+        <p class="eyebrow">05 — UNA ÚLTIMA CONSTELACIÓN</p>
+        <h2>Una carta <em>sin destinatario escrito.</em></h2>
+        <p>Hay palabras que merecen un momento propio.</p>
+      </div>
+      <div class="letter-stage">
+        <button class="envelope" id="envelope" aria-label="Abrir la carta">
+          <span class="envelope-back"></span><span class="letter-paper"><span class="letter-star">✦</span><b>Para alguien que ilumina distinto</b><small>Una carta breve</small></span><span class="envelope-front"></span><span class="envelope-flap"></span>
+        </button>
+        <p class="letter-hint" id="letterHint">TOCÁ EL SOBRE PARA ABRIR</p>
+        <article class="letter-content" id="letterContent" aria-hidden="true">
+          <p class="eyebrow">CON UN POQUITO DE TIMIDEZ</p>
+          <p>No sé qué lugar voy a ocupar en tu historia, pero me gusta la idea de poder formar parte de algún capítulo. Mientras tanto, hice este pequeño universo para guardar un poquito de lo que me hacés sentir.</p>
+          <p>Me gusta descubrirte de a poco, encontrar belleza en esas cosas que quizás para vos son cotidianas y que, sin darte cuenta, pueden mejorarme el día.</p>
+          <p>No hay apuro ni promesas enormes. Solo estas ganas sinceras de seguir conociéndote, de compartir canciones y de ver qué cosas lindas pueden nacer de una coincidencia.</p>
+          <span class="letter-sign">Con cariño, desde este pequeño universo. ✦</span>
+          <button class="text-button close-letter" id="closeLetter">Cerrar la carta ↗</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="wordmark" href="#inicio">DLR<span>✦</span></a><p>Hecho de estrellas, música y un poquito de emoción.</p><a href="#inicio" class="back-top">VOLVER AL INICIO ↑</a></footer>
+  <script src="https://www.youtube.com/iframe_api"></script>
+  <script src="script.js"></script>
+</body>
+</html>
